@@ -1,6 +1,6 @@
 ## Pinout
 
-| TMC  |  BOARD  |   Signal  | Notes
+| TMC  | Breakout |  Signal | Notes
 |---|---|---|---|
 |1     |1       | -||
 |2-3   |2-3     | OA1 |   -> BLK|

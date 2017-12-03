@@ -1,4 +1,5 @@
- | Pin | Signal | Notes |
+## TMC262
+| Pin | Signal | Notes |
 |---|---|---|
    1 |    GND   |-> GND
    2 |    HA1   |-> MOSFET_A:4 (P gate 1)
@@ -35,3 +36,21 @@
   30 |    DIR     | -> I/O:3  (green)
   31 |    STEP    | -> I/O:4  (yellow)
   32 |    TST_MODE| -> GND
+
+
+## MOSFETs
+
+|Pin| Signal | Notes|
+|---|---|---|
+   1,5  |  N sources | -> Rsense + 10R
+   2    | N gate | -> TMC (Lx1)
+   3,7  | VM+ |
+   4    | P gate | -> TMC (Hx1)
+||||
+   5,1  | N sources | -> Rsense + 10R
+   6    | N gate | -> TMC (Lx2)
+   7,3  | VM+ |
+   8    | P gate | -> TMC (Hx2)
+||||
+   9,10,11,12 | Drain |  -> BMx2
+  13,14,15,16 | Drain  | -> BMx1
